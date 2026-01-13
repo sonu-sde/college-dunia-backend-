@@ -1,0 +1,3 @@
+# Validators Directory
+# Place your Joi validation schemas here
+# Example: user.validator.js, auth.validator.js
